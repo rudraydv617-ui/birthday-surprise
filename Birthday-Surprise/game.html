@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container page-card">
+    <h1>Mini Game 🎮</h1>
+    <p class="subtitle">Choose the lucky gift for Reet 💝</p>
+
+    <div class="game-buttons">
+      <button class="game-btn" onclick="showWrong()">🎁</button>
+      <button class="game-btn" onclick="showRight()">🎀</button>
+      <button class="game-btn" onclick="showWrong()">💖</button>
+    </div>
+
+    <div id="gameResult" class="score-box hidden"></div>
+
+    <div class="nav-buttons">
+      <a href="letter.html" class="back-btn">⬅ Back</a>
+      <a href="final.html" class="next-btn">Next ➜</a>
+    </div>
+  </div>
+
+  <script>
+    function showWrong() {
+      const box = document.getElementById("gameResult");
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <h2>Oops 😅</h2>
+        <p>Not this one... try again Reet 💕</p>
+      `;
+    }
+
+    function showRight() {
+      const box = document.getElementById("gameResult");
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <h2>You found the lucky gift 💝</h2>
+        <p>Reet wins the title of the sweetest and most special person ever 🏆</p>
+      `;
+    }
+  </script>
+</body>
+</html>
